@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#100e18"/><stop offset=".55" stop-color="#54202a"/><stop offset="1" stop-color="#100e13"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#f2a660" stop-opacity=".8"/><stop offset=".45" stop-color="#a63d31" stop-opacity=".35"/><stop offset="1" stop-color="#210d18" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x2=".7" y2="1"><stop stop-color="#fff0bc"/><stop offset=".35" stop-color="#ad7739"/><stop offset=".6" stop-color="#f0cc82"/><stop offset="1" stop-color="#5d371e"/></linearGradient>
+<linearGradient id="velvet" x2="1" y2="1"><stop stop-color="#9c2633"/><stop offset=".5" stop-color="#4c101e"/><stop offset="1" stop-color="#1d0913"/></linearGradient>
+<linearGradient id="stone" x2="0" y2="1"><stop stop-color="#382a32"/><stop offset="1" stop-color="#0c0b10"/></linearGradient>
+<pattern id="diamond" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M22 0L44 22 22 44 0 22Z" fill="none" stroke="#db9b64" stroke-opacity=".18" stroke-width="2"/><circle cx="22" cy="22" r="2" fill="#e3a76c"/></pattern>
+<g id="tower" fill="#17131c"><path d="M0 420V175h20v-38h-8l35-90 35 90h-8v38h20v245z"/><path d="M-10 420V250h15v-22h18v22h25v-22h18v22h38v170z"/><path d="M40 198v-31q7-18 14 0v31z" fill="#c36b43" opacity=".65"/></g>
+<g id="pillar"><path d="M0 0h80l-9 40-8 5v410l18 17v20H-2v-20l18-17V45L8 40Z" fill="url(#stone)" stroke="#76513c" stroke-width="3"/><path d="M27 52v394m26-394v394" stroke="#a07150" opacity=".35" stroke-width="3"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1600v800H0z"/>
+<ellipse cx="800" cy="320" rx="660" ry="390" fill="url(#glow)"/>
+<circle cx="800" cy="255" r="116" fill="#e49b66" opacity=".38"/>
+<path d="M0 440L140 340 235 375 355 260 470 355 580 290 690 380 810 310 940 370 1090 250 1200 340 1350 275 1480 350 1600 290V800H0Z" fill="#32232b"/>
+<g opacity=".9"><use href="#tower" x="165" y="120"/><use href="#tower" x="290" y="185"/><use href="#tower" x="1240" y="160"/><use href="#tower" x="1370" y="100"/></g>
+<path d="M0 540Q250 450 480 530T950 515 1600 475V800H0Z" fill="#211922"/>
+<path d="M0 0h1600v100Q800-20 0 100Z" fill="#100e15"/>
+<use href="#pillar" x="65" y="0"/><use href="#pillar" x="1455" y="0"/>
+<path d="M160 0h135v330l-67 80-68-80zM1305 0h135v330l-67 80-68-80z" fill="url(#velvet)" stroke="#a57342" stroke-width="4"/>
+<g fill="none" stroke="url(#gold)" stroke-width="5"><path d="M181 0v318l47 56 46-56V0M1326 0v318l47 56 46-56V0"/></g>
+<path d="M228 112l27 38-27 38-27-38zM1373 112l27 38-27 38-27-38z" fill="url(#gold)"/>
+<g stroke="url(#gold)" stroke-width="5" stroke-linejoin="round">
+<path d="M610 620V278l32 22 20-97 46 55 38-96 54-65 54 65 38 96 46-55 20 97 32-22v342Z" fill="#21151c"/>
+<path d="M656 555V322l30 16 24-62 32 18 58-112 58 112 32-18 24 62 30-16v233Z" fill="url(#velvet)"/>
+<path d="M656 555V322l30 16 24-62 32 18 58-112 58 112 32-18 24 62 30-16v233Z" fill="url(#diamond)" stroke-width="2"/>
+<path d="M594 491l38-22 54 21v110h228V490l54-21 38 22v139H594Z" fill="url(#gold)"/>
+<path d="M622 512h48v84h260v-84h48v105H622Z" fill="#3c2024"/>
+<path d="M664 554q136-28 272 0l-10 43H674Z" fill="url(#velvet)"/>
+<path d="M586 630h428l28 32H558z" fill="#543a32"/>
+</g>
+<path d="M510 663h580l42 32H468zM450 695h700l48 38H402zM380 733h840l65 67H315z" fill="url(#stone)" stroke="#76523d" stroke-width="3"/>
+<path d="M745 663h110l48 137H697z" fill="#681b29" stroke="#aa7646" stroke-width="3"/>
+<g fill="#e6b46e" opacity=".7"><circle cx="410" cy="430" r="3"/><circle cx="1150" cy="380" r="3"/><circle cx="540" cy="220" r="2"/><circle cx="1060" cy="195" r="2"/><circle cx="340" cy="560" r="2"/><circle cx="1250" cy="520" r="3"/></g>
+<path d="M0 0h1600v800H0z" fill="none" stroke="#0c0a10" stroke-width="28"/>
+</svg>
